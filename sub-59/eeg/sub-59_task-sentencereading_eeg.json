@@ -1,0 +1,19 @@
+{
+  "TaskName": "Sentence reading with predictability and constraint manipulation",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5632.673828125,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Participants read two related German sentences per trial; the second (critical) sentence was shown word by word (190 ms per word plus 20 ms per letter, target noun 700 ms, 300 ms interstimulus interval), after 50% of the sentences a yes/no comprehension question was answered with a game controller; 224 items in a Latin square, breaks every 30 sentences (Stone et al., Neurobiology of Language 2023, Procedure)."
+}

@@ -1,0 +1,25 @@
+{
+  "Name": "Raw EEG data for the experiment reported in \"Understanding the effects of constraint and predictability in ERP\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Stone, Kate",
+    "Nicenboim, Bruno",
+    "Vasishth, Shravan",
+    "Rösler, Frank"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.6992085",
+      "URL": "https://zenodo.org/records/6992085"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.6992084",
+    "https://zenodo.org/records/6992085",
+    "https://doi.org/10.5281/zenodo.7334781"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

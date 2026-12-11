@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG data for the experiment reported in \"Understanding the effects of constraint and predictability in ERP\"",
-  "description": "Raw EEG recordings from 74 participants who read sentences in an experiment on how contextual constraint and word predictability affect event-related potentials. The data were recorded with a Brain Products system at 512 Hz and are packaged in BIDS from the original Zenodo release. The dataset accompanies a publication in Neurobiology of Language.",
-  "methods_description": "EEG was recorded in BrainVision format at 512 Hz during a sentence reading task presented with OpenSesame. Participant log files from the presentation paradigm are available separately. Subject 15 (software crash) and subjects 40-43 (corrupted data) are included for transparency but were excluded from preprocessing and final analysis.",
+  "description": "Raw EEG recordings from 74 participants who read sentences in an experiment on how contextual constraint and word predictability affect event-related potentials. The data are BrainVision recordings sampled at 512 Hz and packaged in BIDS format from the original Zenodo release. The dataset supports analyses of predictability and constraint effects in language comprehension, including the N400.",
+  "methods_description": "EEG was recorded with a Brain Products system at 512 Hz while participants read sentences in a presentation paradigm run in OpenSesame. Written informed consent was obtained from all participants. Subject 15 (recording software crash) and subjects 40-43 (corrupted EEG) were not preprocessed for the final analysis.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "98d797ef4da53911c654ecfb6bcb4e7b73ac8e19113f8103c46d6ff317979215"
+  "source_hash": "2440ef43025f10db5220b548f8e336d17f6d6117c6da9bc3136ede2aaef42cfa"
 }

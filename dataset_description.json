@@ -26,5 +26,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The study protocol was approved by the Ethics Committee of the German Psychological Society (Deutsche Gesellschaft fuer Psychologie, DGPs, protocol reference MR102018) and conducted in accordance with the Declaration of Helsinki with written informed consent obtained from all participants."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001329"
 }

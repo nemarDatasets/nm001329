@@ -12,14 +12,19 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.6992085",
-      "URL": "https://zenodo.org/records/6992085"
+      "URL": "https://zenodo.org/records/6992085",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1162/nol_a_00094",
     "https://doi.org/10.5281/zenodo.6992084",
     "https://zenodo.org/records/6992085",
     "https://doi.org/10.5281/zenodo.7334781"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The study protocol was approved by the Ethics Committee of the German Psychological Society (Deutsche Gesellschaft fuer Psychologie, DGPs, protocol reference MR102018) and conducted in accordance with the Declaration of Helsinki with written informed consent obtained from all participants."
+  ]
 }
